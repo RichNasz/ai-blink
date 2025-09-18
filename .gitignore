@@ -1,0 +1,51 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+*.swp
+*.swo
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Documentation build artifacts
+docs/doxygen/
+docs/_build/
+docs/.doctrees/
+
+# Flash download tool files
+*.bin
+*.elf
+*.map
+*.ld
+
+# ESP-IDF managed components
+managed_components/
+
+# ESP-IDF tools and environments
+esp-idf/
+.espidf/

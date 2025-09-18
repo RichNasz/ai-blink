@@ -1,0 +1,22 @@
+[
+    {
+        "key": "ctrl+alt+d",
+        "command": "doxdocgen.generateDocumentation",
+        "when": "editorTextFocus && editorLangId =~ /c|c\\+\\+|cpp/"
+    },
+    {
+        "key": "ctrl+alt+f",
+        "command": "doxdocgen.generateFileDocumentation",
+        "when": "editorTextFocus && editorLangId =~ /c|c\\+\\+|cpp/"
+    },
+    {
+        "key": "ctrl+alt+s",
+        "command": "doxdocgen.generateSetterDocumentation",
+        "when": "editorTextFocus && editorLangId =~ /c|c\\+\\+|cpp/"
+    },
+    {
+        "key": "ctrl+alt+g",
+        "command": "doxdocgen.generateGetterDocumentation", 
+        "when": "editorTextFocus && editorLangId =~ /c|c\\+\\+|cpp/"
+    }
+]

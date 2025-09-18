@@ -1,0 +1,115 @@
+# Doxyfile configuration for AI-Blink ESP32 project
+# Generated with: doxygen -g
+
+# Project settings
+PROJECT_NAME           = "AI-Blink ESP32"
+PROJECT_NUMBER         = "1.0.0"
+PROJECT_BRIEF          = "LED Pattern Cycling System for Adafruit HUZZAH32"
+
+# Input settings
+INPUT                  = ../main \
+                        ../Specs/CodingSpec.md \
+                        ../Specs/FunctionalSpec.md \
+                        ../Specs/HUZZAH32_Spec.md \
+                        ../Specs/AIGenLessonsLearned.md
+
+RECURSIVE              = YES
+EXCLUDE_PATTERNS       = */build/* \
+                        */sdkconfig*
+
+# Output settings
+OUTPUT_DIRECTORY       = ./doxygen
+HTML_OUTPUT            = html
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_RTF           = NO
+GENERATE_MAN           = NO
+GENERATE_XML           = NO
+
+# HTML settings
+# HTML_HEADER            = header.html
+# HTML_FOOTER            = footer.html
+# HTML_STYLESHEET        = doxygen-awesome.css
+
+# Code parsing
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+EXTRACT_ANON_NSPACES   = YES
+
+# Documentation features
+BRIEF_MEMBER_DESC      = YES
+REPEAT_BRIEF           = YES
+ALWAYS_DETAILED_SEC    = NO
+INLINE_INHERITED_MEMB  = NO
+FULL_PATH_NAMES        = YES
+STRIP_FROM_PATH       = ../
+STRIP_FROM_INC_PATH   = ../
+
+# Diagrams (requires Graphviz)
+HAVE_DOT               = YES
+# DOT_FONTNAME           = Helvetica  # Obsolete
+# DOT_FONTSIZE           = 10        # Obsolete
+# CLASS_DIAGRAMS         = YES       # Obsolete
+HIDE_UNDOC_RELATIONS   = NO
+UML_LOOK               = YES
+DOT_UML_DETAILS        = YES
+DOT_WRAP_THRESHOLD     = 17
+
+# Search and navigation
+SEARCHENGINE           = YES
+SERVER_BASED_SEARCH    = NO
+EXTERNAL_SEARCH        = NO
+
+# Code examples
+EXAMPLE_PATH           = examples
+EXAMPLE_PATTERNS       = *.c *.cpp *.h
+
+# Custom settings for ESP32 projects
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = YES
+EXPAND_ONLY_PREDEF     = YES
+PREDEFINED             = "ESP_LOGI(tag,...)=" \
+                        "ESP_LOGE(tag,...)=" \
+                        "ESP_LOGW(tag,...)=" \
+                        "ESP_LOGD(tag,...)=" \
+                        "ESP_LOGV(tag,...)="
+
+# File patterns
+FILE_PATTERNS          = *.c \
+                        *.cpp \
+                        *.h \
+                        *.hpp \
+                        *.md \
+                        *.txt
+
+# Extensions to parse
+EXTENSION_MAPPING      = .inc=C++ \
+                        .md=Markdown
+
+# Warnings
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_NO_PARAMDOC       = YES
+WARN_FORMAT            = "$file:$line: $text"
+WARN_LOGFILE           = doxygen_warnings.log
+
+# Additional settings for modern output
+GENERATE_TREEVIEW      = YES
+USE_MATHJAX            = YES
+MATHJAX_FORMAT         = HTML-CSS
+HTML_DYNAMIC_SECTIONS  = YES
+SEARCHENGINE           = YES
+DISABLE_INDEX          = NO
+
+# ESP-IDF specific settings
+# FILTER_PATTERNS        = *.c=esp32_filter.py \
+#                         *.h=esp32_filter.py
+
+# Custom CSS for better appearance
+# HTML_EXTRA_STYLESHEET  = doxygen-awesome.css
+HTML_COLORSTYLE_HUE    = 209
+HTML_COLORSTYLE_SAT    = 255
+HTML_COLORSTYLE_GAMMA  = 113

@@ -1,0 +1,13 @@
+{
+    "recommendations": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools",
+        "christian-kohler.path-intellisense",
+        "cschlosser.doxdocgen",
+        "bbenoist.Doxygen",
+        "aaron-bond.better-comments",
+        "yzhang.markdown-all-in-one",
+        "DavidAnson.vscode-markdownlint",
+        "bierner.markdown-preview-github-styles"
+    ]
+}

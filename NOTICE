@@ -1,0 +1,74 @@
+AI-Blink: ESP32 LED Pattern Cycling System
+
+This product includes software originally developed by Richard Naszcyniec
+with assistance from Grok Code Fast 1 AI.
+
+Portions of this software were developed with the assistance of Grok Code Fast 1,
+an AI developed by xAI. Special thanks to xAI for providing advanced AI assistance
+in code generation, specification development, architecture design, and documentation.
+
+This software includes components from the following open source projects:
+
+1. ESP-IDF (Espressif IoT Development Framework)
+   - Copyright (c) 2015-2024 Espressif Systems
+   - Licensed under Apache License 2.0
+   - https://github.com/espressif/esp-idf
+
+2. FreeRTOS
+   - Copyright (c) 2020 Amazon Web Services, Inc.
+   - Licensed under MIT License
+   - https://www.freertos.org/
+
+================================================================================
+
+AI Code Generation Acknowledgment:
+
+This project was created using an innovative AI-assisted development approach.
+The AI (Grok Code Fast 1 by xAI) provided significant assistance in:
+
+- Code generation and optimization
+- Specification development and refinement
+- Architecture design and implementation patterns
+- Testing and debugging methodologies
+- Documentation and project structure organization
+- Error resolution and troubleshooting guidance
+
+The human developer (Richard Naszcyniec) provided:
+- Project vision and requirements definition
+- Hardware selection and testing
+- Integration and validation
+- Final quality assurance and deployment
+- Open source licensing and community preparation
+
+This collaboration demonstrates the powerful synergy between human expertise
+and AI assistance in modern software development.
+
+================================================================================
+
+Third-Party Dependencies:
+
+This project depends on the following third-party components:
+
+- ESP-IDF v5.5.1 (Apache 2.0 License)
+- FreeRTOS (MIT License)
+
+All dependencies are properly licensed and compatible with the Apache 2.0 license
+of this project.
+
+================================================================================
+
+Contact Information:
+
+For questions about this software, please contact:
+Richard Naszcyniec (Original Developer)
+Project: https://github.com/rnaszcyn/ai-blink
+Email: [Contact information available on GitHub profile]
+
+================================================================================
+
+Special Thanks:
+
+- Adafruit Industries for the HUZZAH32 ESP32 Feather Board
+- Espressif Systems for the ESP32 microcontroller and ESP-IDF framework
+- xAI for Grok Code Fast 1 AI assistance
+- The open source community for inspiration and support
